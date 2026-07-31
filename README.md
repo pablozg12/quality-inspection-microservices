@@ -23,6 +23,7 @@ The core flow: an inspector logs a defect through the UI, the **Inspection Servi
 
 Services are coordinated through a Node.js **API Gateway** and decoupled via a **RabbitMQ** message broker. Internal service-to-service calls use **HTTP/2**, event messaging uses **AMQP**, and each service talks to its database over **TCP**. An NGINX reverse proxy serves the React frontend.
 
+
 ## Services
 
 | Service | Language | Responsibility |
@@ -86,3 +87,6 @@ The building process involved:
 - An **API Gateway** as a single, centralized entry point.
 - **Containerizing** and orchestrating a distributed system with Docker Compose across multiple servers.
 - Integrating with **external systems** (ERP and QA).
+
+## Component Diagram
+![Component Diagram](assets/architecture.png)
