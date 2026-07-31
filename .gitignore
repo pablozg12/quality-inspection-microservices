@@ -45,18 +45,19 @@ env/
 *.sqlite3
 *.db
 
-### === IDEs / editores ===
+### === IDEs / editors ===
 .vscode/
 .idea/
 *.swp
 *.swo
 
-### === Sistema operativo ===
+### === OS ===
+**/.DS_Store
 .DS_Store
 Thumbs.db
 desktop.ini
 
-### === Secretos / config local ===
+### === Local config / secrets ===
 *.pem
 *.key
 secrets.yml
