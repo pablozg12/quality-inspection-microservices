@@ -15,8 +15,8 @@ services:
       RABBITMQ_DEFAULT_PASS: admin
     volumes:
       - rabbitmq_data:/var/lib/rabbitmq
-      - ./broker/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
-      - ./broker/definitions.json:/etc/rabbitmq/definitions.json:ro
+      - ./BrokerRabbitMQ/rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
+      - ./BrokerRabbitMQ/definitions.json:/etc/rabbitmq/definitions.json:ro
     healthcheck:
       test: ["CMD", "rabbitmq-diagnostics", "ping"]
       interval: 10s
